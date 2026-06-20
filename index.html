@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>プリント完成形 001</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --page-bg: #f3f4f6;
+        --frame-bg: #ffffff;
+        --frame-shadow: 0 20px 48px rgba(15, 23, 42, 0.12);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        background:
+          radial-gradient(circle at top, rgba(255, 255, 255, 0.75), transparent 38%),
+          var(--page-bg);
+        font-family: "Segoe UI", sans-serif;
+      }
+
+      main {
+        width: min(100%, 1120px);
+        padding: 16px;
+      }
+
+      .sheet {
+        margin: 0;
+        background: var(--frame-bg);
+        box-shadow: var(--frame-shadow);
+      }
+
+      img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+
+      @media (max-width: 640px) {
+        main {
+          padding: 0;
+        }
+
+        .sheet {
+          box-shadow: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <figure class="sheet">
+        <img src="./プリント完成形_001.png" alt="ハングル学習プリント完成形 001">
+      </figure>
+    </main>
+  </body>
+</html>
